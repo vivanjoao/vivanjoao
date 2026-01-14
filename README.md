@@ -18,9 +18,6 @@
 ## 🚀 Sobre mim
 - 🎓 Estudante do 4° ano de Ciência da Computação (UNESP)
 - 💼 À procura do primeiro estágio (Backend / Fullstack)
-- 🧠 A estudar: Redes, SO, Concorrência e Compiladores
-- 🛠️ Gosto de construir projectos do 0 ao deploy (Docker + Cloud)
-
 ---
 
 ## 🧰 Tech Stack
