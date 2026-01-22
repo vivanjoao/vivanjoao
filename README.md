@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou o João 👋</h1>
 <p align="center">
-  Estudante de Ciência da Computação • Dev Fullstack 
+  Estudante de Ciência da Computação • Desenvolvedor
   📍 São José do Rio Preto, Brasil 🇧🇷
 </p>
 
