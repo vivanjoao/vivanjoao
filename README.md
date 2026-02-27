@@ -17,7 +17,6 @@
 
 ## 🚀 Sobre mim
 - 🎓 Estudante do 4° ano de Ciência da Computação (UNESP)
-- 💼 À procura do primeiro estágio (Backend / Fullstack)
 ---
 
 ## 🧰 Tech Stack
